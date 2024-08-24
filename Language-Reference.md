@@ -1,5 +1,3 @@
-# Language Reference
-
 This is the reference for websynth's wasmbeat language. It is an easy way to enter bytebeat expressions that run on top of the Wasm virtual machine.
 
 ## Syntax
