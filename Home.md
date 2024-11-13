@@ -42,7 +42,7 @@ Number and variables can be multiplied implicitly by concatenation, i.e. `3i` is
 
 ### Bytebeat
 
-The bytebeat mode generates the signal by calculating the level based on 
+The bytebeat mode generates the signal by calculating the level by
 TODO
 
 ### Wasmbeat
@@ -52,7 +52,14 @@ TODO
 
 ## Envelope
 
-TODO
+The envelope alters the level of each note over time.
+
+| Parameter | Description
+| --------- | -----------
+| Attack    | The time from the note onset to the peak
+| Decay     | The time from the peak to the sustain level
+| Sustain   | The level of held notes relative to the peak
+| Release   | The time from note release to silence
 
 ## Plans
 
@@ -64,3 +71,4 @@ TODO
 -- have each section of the keyboard assignable to a different synth mode/envelope/etc
 - Add options for sustain and release of the envelope of the sustain pedal
 -- currently, notes held with the sustain pedal follow the same envelope as notes held on the keyboard
+- Karplus-Strong synthesis mode
