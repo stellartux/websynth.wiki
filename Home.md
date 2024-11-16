@@ -72,3 +72,8 @@ The envelope alters the level of each note over time.
 - Add options for sustain and release of the envelope of the sustain pedal
 -- currently, notes held with the sustain pedal follow the same envelope as notes held on the keyboard
 - Karplus-Strong synthesis mode
+- Polyphony modes
+-- polyphonic
+-- monophonic
+-- glissando
+-- arpeggio/trill
