@@ -64,16 +64,20 @@ The envelope alters the level of each note over time.
 ## Plans
 
 - More instructions for the wasmbeat mode.
--- `swap` `dup`
--- macros
--- functions
+  - `swap` `dup`
+  - macros
+  - functions
 - Keyboard split
--- have each section of the keyboard assignable to a different synth mode/envelope/etc
+  - have each section of the keyboard assignable to a different synth mode/envelope/etc
 - Add options for sustain and release of the envelope of the sustain pedal
--- currently, notes held with the sustain pedal follow the same envelope as notes held on the keyboard
+  - currently, notes held with the sustain pedal follow the same envelope as notes held on the keyboard
 - Karplus-Strong synthesis mode
 - Polyphony modes
--- polyphonic
--- monophonic
--- glissando
--- arpeggio/trill
+  - polyphonic
+  - monophonic
+  - glissando
+  - arpeggio/trill
+- Alternate tunings
+  - 12TET
+  - Just Intonation
+  - [Stretch tuning](https://www.fenderrhodes.com/org/manual/fig5-4.gif)
